@@ -5,11 +5,11 @@
 # Rode DENTRO da pasta do repositório já criado.
 set -e
 
-OWNER="@me"
+OWNER="Erickcoutinho2355"
 REPO_FULL=$(gh repo view --json nameWithOwner -q .nameWithOwner)
 TITLE="Eu Sou a Lenda - Cronograma"
 
-PNUM=$(gh project create --owner "$OWNER" --title "$TITLE" --format json | jq -r .number)
+PNUM=2 
 PID=$(gh project view "$PNUM" --owner "$OWNER" --format json | jq -r .id)
 gh project link "$PNUM" --owner "$OWNER" --repo "$REPO_FULL"
 gh project field-create "$PNUM" --owner "$OWNER" --name "Start date" --data-type DATE
