@@ -1,8 +1,28 @@
 [gd_scene format=3 uid="uid://c352kxy5ma7o3"]
 
+[ext_resource type="Script" uid="uid://bf5df3qr3hpj7" path="res://scenes/main.gd" id="1_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://d2o2oadrc3dok" path="res://scenes/player.tscn" id="1_o5qli"]
 
 [node name="Main" type="Node2D" unique_id=855151703]
+script = ExtResource("1_0wfyh")
 
 [node name="Player" parent="." unique_id=136510496 instance=ExtResource("1_o5qli")]
 position = Vector2(568, 334)
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1946771783]
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=339758169]
+
+[node name="ClockLabel" type="Label" parent="HUD" unique_id=1310466482]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 114.0
+offset_bottom = 43.0
+text = "Dia 1 - 08:00"
+
+[node name="WarningLabel" type="Label" parent="HUD" unique_id=1905031878]
+offset_left = 300.0
+offset_top = 20.0
+offset_right = 511.0
+offset_bottom = 43.0
+text = "O anoitecer está chegando!"
