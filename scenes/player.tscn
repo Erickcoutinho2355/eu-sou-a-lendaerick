@@ -1,20 +1,70 @@
 [gd_scene format=3 uid="uid://d2o2oadrc3dok"]
 
 [ext_resource type="Script" uid="uid://cp3dh152gpf41" path="res://scenes/player.gd" id="1_g2els"]
-[ext_resource type="Texture2D" uid="uid://dq4dbwqd1k7m5" path="res://icon.svg" id="2_qhqgy"]
+[ext_resource type="Texture2D" uid="uid://fik068ij4oma" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0476_Capa-477.png" id="2_y4r1p"]
+[ext_resource type="Texture2D" uid="uid://b7vv5r0ls74uf" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0477_Capa-478.png" id="3_d2wvv"]
+[ext_resource type="Texture2D" uid="uid://br8f7fyfup0bi" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0478_Capa-479.png" id="4_3v2ag"]
+[ext_resource type="Texture2D" uid="uid://fpru41groclt" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0481_Capa-482.png" id="5_jej6c"]
+[ext_resource type="Texture2D" uid="uid://tohifhc065w0" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0482_Capa-483.png" id="6_f1ej7"]
+[ext_resource type="Texture2D" uid="uid://mom7icsm6y37" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0479_Capa-480.png" id="7_oprun"]
+[ext_resource type="Texture2D" uid="uid://bin7emc8xeqpv" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0480_Capa-481.png" id="8_a8ls1"]
+[ext_resource type="Texture2D" uid="uid://b3u1oehvcvke6" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0483_Capa-484.png" id="9_qfm1y"]
+[ext_resource type="Texture2D" uid="uid://cebmtt5bv2uml" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0484_Capa-485.png" id="10_fulsm"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l2of0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_y4r1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_d2wvv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3v2ag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_jej6c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_f1ej7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_oprun")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_a8ls1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qfm1y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fulsm")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_l2of0"]
-radius = 90.79648
+radius = 6.0
 
-[node name="Player" type="CharacterBody2D" unique_id=136510496]
+[node name="Player" type="CharacterBody2D" unique_id=136510496 groups=["player"]]
 script = ExtResource("1_g2els")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2077532444]
-texture = ExtResource("2_qhqgy")
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=101892800]
+scale = Vector2(1.1629466, 0.99999976)
+sprite_frames = SubResource("SpriteFrames_l2of0")
+autoplay = "default"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1312101186]
-position = Vector2(-1, -3)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1312101186 groups=["player"]]
 shape = SubResource("CircleShape2D_l2of0")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=460537075]
 zoom = Vector2(2, 2)
+limit_left = 0
+limit_top = 250
+limit_right = 1152
+limit_bottom = 580
+
+[node name="GunPoint" type="Marker2D" parent="." unique_id=2008924583]

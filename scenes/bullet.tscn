@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c5fq1g2gjmh5u"]
+
+[ext_resource type="Script" uid="uid://b8e1wlq4u3kv8" path="res://scenes/bullet.gd" id="1_mkf8s"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g2els"]
+radius = 4.0
+
+[node name="Bullet" type="Area2D" unique_id=641642730]
+script = ExtResource("1_mkf8s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=202114773]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=83057938]
+shape = SubResource("CircleShape2D_g2els")

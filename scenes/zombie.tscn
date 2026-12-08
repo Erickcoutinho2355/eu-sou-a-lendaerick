@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://l4wmymlhmk57"]
+
+[ext_resource type="Script" uid="uid://byck043idpspf" path="res://scenes/zombie.gd" id="1_1vlb3"]
+[ext_resource type="Texture2D" uid="uid://m871pwkho45h" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Kid Zombie Animation Frames/Zombie-Tileset---_0430_Capa-431.png" id="2_jjlcg"]
+[ext_resource type="Texture2D" uid="uid://5vtypvrs8kjm" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Kid Zombie Animation Frames/Zombie-Tileset---_0431_Capa-432.png" id="3_iblsu"]
+[ext_resource type="Texture2D" uid="uid://47jmqvt7740l" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Kid Zombie Animation Frames/Zombie-Tileset---_0432_Capa-433.png" id="4_ida1p"]
+[ext_resource type="Texture2D" uid="uid://de083vwtasai6" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Kid Zombie Animation Frames/Zombie-Tileset---_0433_Capa-434.png" id="5_u6hpf"]
+[ext_resource type="Texture2D" uid="uid://dg435u103anag" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Kid Zombie Animation Frames/Zombie-Tileset---_0434_Capa-435.png" id="6_eskk2"]
+[ext_resource type="Texture2D" uid="uid://08bwl8mpbsed" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Kid Zombie Animation Frames/Zombie-Tileset---_0435_Capa-436.png" id="7_us5qj"]
+[ext_resource type="Texture2D" uid="uid://bn0x51mci2ay7" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Kid Zombie Animation Frames/Zombie-Tileset---_0436_Capa-437.png" id="8_xtb48"]
+[ext_resource type="Texture2D" uid="uid://bh5dp6dnxn1o6" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Kid Zombie Animation Frames/Zombie-Tileset---_0437_Capa-438.png" id="9_f78au"]
+[ext_resource type="Texture2D" uid="uid://b02wm2klb88up" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Kid Zombie Animation Frames/Zombie-Tileset---_0438_Capa-439.png" id="10_5ncdm"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l2of0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_jjlcg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_iblsu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ida1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_u6hpf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_eskk2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_us5qj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_xtb48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_f78au")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_5ncdm")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1vlb3"]
+radius = 10.049875
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_l2of0"]
+radius = 15.811388
+
+[node name="Zombie" type="CharacterBody2D" unique_id=1212418426 groups=["zombies"]]
+script = ExtResource("1_1vlb3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1280977162]
+scale = Vector2(2.4166667, 2.8)
+sprite_frames = SubResource("SpriteFrames_l2of0")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=646888186]
+shape = SubResource("CircleShape2D_1vlb3")
+
+[node name="DamageArea" type="Area2D" parent="." unique_id=972961754]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DamageArea" unique_id=399259755]
+shape = SubResource("CircleShape2D_l2of0")
