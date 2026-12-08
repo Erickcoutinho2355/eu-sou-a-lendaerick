@@ -10,6 +10,10 @@
 [ext_resource type="Texture2D" uid="uid://bin7emc8xeqpv" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0480_Capa-481.png" id="8_a8ls1"]
 [ext_resource type="Texture2D" uid="uid://b3u1oehvcvke6" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0483_Capa-484.png" id="9_qfm1y"]
 [ext_resource type="Texture2D" uid="uid://cebmtt5bv2uml" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0484_Capa-485.png" id="10_fulsm"]
+[ext_resource type="Texture2D" uid="uid://bpeqs0leyg0lo" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Knife Attack Animation Frames/Zombie-Tileset---_0375_Capa-376.png" id="11_f1ej7"]
+[ext_resource type="Texture2D" uid="uid://btl06eyjvpbi2" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Knife Attack Animation Frames/Zombie-Tileset---_0376_Capa-377.png" id="12_oprun"]
+[ext_resource type="Texture2D" uid="uid://ta3xvy6uvfi5" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Knife Attack Animation Frames/Zombie-Tileset---_0377_Capa-378.png" id="13_a8ls1"]
+[ext_resource type="Texture2D" uid="uid://pi8bf60iijg8" path="res://assets/Zombie Apocalypse Tileset/Zombie Apocalypse Tileset/Organized separated sprites/Knife Attack Animation Frames/Zombie-Tileset---_0378_Capa-379.png" id="14_qfm1y"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_l2of0"]
 animations = [{
@@ -49,6 +53,28 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_l2of0"]
 radius = 6.0
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_h6qxl"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h6qxl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_f1ej7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_oprun")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_a8ls1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_qfm1y")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
 [node name="Player" type="CharacterBody2D" unique_id=136510496 groups=["player"]]
 script = ExtResource("1_g2els")
 
@@ -68,3 +94,13 @@ limit_right = 1152
 limit_bottom = 580
 
 [node name="GunPoint" type="Marker2D" parent="." unique_id=2008924583]
+
+[node name="FacaoArea" type="Area2D" parent="." unique_id=211327288]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FacaoArea" unique_id=1853738646]
+position = Vector2(20, 0)
+shape = SubResource("CircleShape2D_h6qxl")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="FacaoArea" unique_id=162894996]
+sprite_frames = SubResource("SpriteFrames_h6qxl")
+autoplay = "default"
