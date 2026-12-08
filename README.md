@@ -1,45 +1,71 @@
 # Eu Sou a Lenda — Jogo Top-Down de Sobrevivência
 
-Jogo top-down de sobrevivência inspirado no livro **Eu Sou a Lenda** (*I Am Legend*), de Richard Matheson.
-Você é Robert Neville, aparentemente o último homem vivo: de dia explora a cidade em busca de suprimentos e caça vampiros adormecidos; à noite precisa proteger a casa.
+Jogo top-down de sobrevivência desenvolvido como projeto acadêmico, utilizando **Godot 4**.
 
-> Projeto acadêmico — UEA/EST. Feito em **Godot 4**.
+O jogador precisa sobreviver em um ambiente infestado de zumbis. Para isso, deve se movimentar pelo mapa, eliminar os inimigos e administrar sua vida enquanto enfrenta as ameaças.
+
+**Projeto acadêmico — UEA/EST.**
 
 ## Sobre o jogo
-- **Dia:** explore, colete comida, madeira, alho e estacas.
-- **Noite:** vampiros cercam a casa. Use estacas, alho e barricadas para sobreviver.
-- **Sobrevivência:** gerencie fome e saúde (e sanidade, se houver tempo).
-- **Objetivo:** sobreviver ao número de noites definido.
-- Ben Cortman grita do lado de fora todas as noites, como no livro.
+
+- **Movimentação:** explore o mapa controlando o personagem.
+- **Combate:** utilize sua arma para atirar nos zumbis.
+- **Inimigos:** os zumbis perseguem o jogador quando estão próximos.
+- **Ciclo de dia e noite:** o comportamento e a quantidade de zumbis variam conforme o período.
+- **Sistema de vida:** o jogador perde vida ao receber ataques dos zumbis.
+- **Limite de inimigos:** existe um limite de zumbis simultâneos no mapa.
+- **Game Over:** quando a vida do jogador chega a zero, a tela de Game Over é exibida, permitindo reiniciar a partida.
 
 ## Controles
+
 | Ação | Tecla |
 |---|---|
-| Mover | W A S D / setas |
-| Interagir / coletar | E |
-| Atacar | Espaço / clique |
+| Movimentar o personagem | W/A/S/D |
+| Atirar | Mouse esquerdo |
 
-> Ajuste esta tabela conforme os controles finais.
+## Como jogar pelo navegador
 
-## Como rodar
+O jogo está publicado no GitHub Pages e pode ser acessado diretamente pelo navegador:
+
+**[Jogar Eu Sou a Lenda](https://erickcoutinho2355.github.io/eu-sou-a-lendaerick/)**
+
+## Como executar o projeto
+
 1. Instale o [Godot 4](https://godotengine.org/download).
-2. Clone o repositório: `git clone <URL-DO-REPOSITORIO>`
-3. Abra a pasta no Godot (`Import` → `project.godot`) e aperte **F5**.
+2. Clone o repositório:
+
+   ```bash
+   git clone https://github.com/erickcoutinho2355/eu-sou-a-lendaerick.git
+   ```
+
+3. Abra o projeto pelo Godot, selecionando o arquivo `project.godot`.
+4. Execute o jogo utilizando a tecla **F6** ou **F5**, conforme a cena selecionada.
 
 ## Estrutura do projeto
+
+```text
+assets/     Imagens, sprites e outros recursos visuais
+scenes/     Cenas do jogo (.tscn) e scripts relacionados
+scripts/    Scripts do projeto (.gd)
+docs/       Arquivos da versão Web publicada no GitHub Pages
 ```
-assets/    sprites, tilesets, áudio (todos do itch.io ou autorais)
-scenes/    cenas do Godot (.tscn)
-scripts/   scripts GDScript (.gd)
-docs/      site (GitHub Pages)
-```
+
+## Publicação
+
+O jogo possui uma versão Web exportada pelo Godot e hospedada no GitHub Pages.
+
+**Link:** https://erickcoutinho2355.github.io/eu-sou-a-lendaerick/
 
 ## Planejamento
-O cronograma (diagrama de Gantt / Roadmap) está no **GitHub Projects** deste repositório, com uma issue por tarefa.
-Os commits referenciam as issues (ex.: `feat: movimento do jogador (#6)`).
+
+O cronograma de desenvolvimento será organizado no **GitHub Projects**, utilizando uma visualização de acompanhamento das tarefas.
+
+Os commits do repositório registram as alterações e o desenvolvimento do projeto.
 
 ## Créditos
-Todos os assets, com autor, link e licença, estão em [CREDITS.md](CREDITS.md).
+
+Os créditos dos recursos utilizados no jogo estão disponíveis no arquivo [CREDITS.md](CREDITS.md).
 
 ## Autor
-Erick Magalhães Coutinho
+
+**Erick Magalhães Coutinho**/
